@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>novel Gym</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    body {
+      background: #0f0f0f;
+      color: #fff;
+      line-height: 1.6;
+    }
+
+    /* NAVBAR */
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 60px;
+      position: fixed;
+      width: 100%;
+      background: rgba(0,0,0,0.7);
+      backdrop-filter: blur(8px);
+      z-index: 1000;
+    }
+
+    header h1 {
+      color: #ff3c00;
+      letter-spacing: 2px;
+    }
+
+    nav a {
+      color: #fff;
+      margin-left: 25px;
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #ff3c00;
+    }
+
+    /* HERO SECTION */
+    .hero {
+      height: 100vh;
+      background: linear-gradient(to right, rgba(0,0,0,0.8), rgba(0,0,0,0.4)),
+      url("https://images.unsplash.com/photo-1558611848-73f7eb4001a1") center/cover no-repeat;
+      display: flex;
+      align-items: center;
+      padding: 0 60px;
+    }
+
+    .hero-content {
+      max-width: 600px;
+      animation: fadeIn 2s ease;
+    }
+
+    .hero h2 {
+      font-size: 60px;
+      margin-bottom: 20px;
+    }
+
+    .hero span {
+      color: #ff3c00;
+    }
+
+    .hero p {
+      font-size: 18px;
+      margin-bottom: 30px;
+      color: #ccc;
+    }
+
+    .btn {
+      padding: 15px 35px;
+      background: #ff3c00;
+      border: none;
+      color: #fff;
+      font-size: 16px;
+      cursor: pointer;
+      border-radius: 30px;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .btn:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 20px #ff3c00;
+    }
+
+    /* SECTIONS */
+    section {
+      padding: 80px 60px;
+    }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 60px;
+    }
+
+    .section-title h3 {
+      font-size: 40px;
+      color: #ff3c00;
+    }
+
+    /* FEATURES */
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+    }
+
+    .feature-box {
+      background: #1a1a1a;
+      padding: 40px;
+      border-radius: 15px;
+      text-align: center;
+      transition: transform 0.4s, box-shadow 0.4s;
+    }
+
+    .feature-box:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 0 25px rgba(255,60,0,0.5);
+    }
+
+    .feature-box h4 {
+      margin: 20px 0;
+      font-size: 22px;
+    }
+
+    /* PRICING */
+    .pricing {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+    }
+
+    .price-card {
+      background: linear-gradient(145deg, #1a1a1a, #111);
+      padding: 40px;
+      border-radius: 20px;
+      text-align: center;
+      border: 2px solid #ff3c00;
+    }
+
+    .price-card h4 {
+      font-size: 28px;
+      margin-bottom: 10px;
+    }
+
+    .price {
+      font-size: 40px;
+      color: #ff3c00;
+      margin: 20px 0;
+    }
+
+    /* FOOTER */
+    footer {
+      text-align: center;
+      padding: 30px;
+      background: #000;
+      color: #777;
+    }
+
+    @keyframes fadeIn {
+      from {opacity: 0; transform: translateY(30px);}
+      to {opacity: 1; transform: translateY(0);}
+    }
+
+    @media (max-width: 768px) {
+      header {
+        padding: 20px;
+      }
+
+      .hero h2 {
+        font-size: 42px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>novel haylish</h1>
+  <nav>
+    <a href="https://www.tiktok.com/@novelhaylush">Home</a>
+    <a href="#">Programs</a>
+    <a href="#">Pricing</a>
+    <a href="mailto:Novelftwi@gmail.com">contact us</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-content">
+    <h2>Build Your <span>Best Body</span></h2>
+    <p>Train harder, get stronger, and transform your life with world-class equipment and expert trainers.</p>
+    <button  class="btn"> <a href="https://www.tiktok.com/@novelhaylush"> Join Now </a></button>
+  </div>
+</section>
+
+<section>
+  <div class="section-title">
+    <h3>Why Choose Us</h3>
+  </div>
+
+  <div class="features">
+    <div class="feature-box">
+      <h4>Modern Equipment</h4>
+      <p>Top-quality machines for serious training.</p>
+    </div>
+
+    <div class="feature-box">
+      <h4>Expert Trainers</h4>
+      <p>Certified coaches to guide your journey.</p>
+    </div>
+
+    <div class="feature-box">
+      <h4>Flexible Timing</h4>
+      <p>Open 24/7 to fit your schedule.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="section-title">
+    <h3>Membership Plans</h3>
+  </div>
+
+  <div class="pricing">
+    <div class="price-card">
+      <h4>Basic</h4>
+      <div class="price">$19</div>
+      <p>Gym Access</p>
+    </div>
+
+    <div class="price-card">
+      <h4>Pro</h4>
+      <div class="price">$39</div>
+      <p>Gym + Classes</p>
+    </div>
+
+    <div class="price-card">
+      <h4>Elite</h4>
+      <div class="price">$100</div>
+      <p>All Access + Trainer</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  © 2026 PowerFit Gym. Train Hard. Stay Strong.
+</footer>
+
+</body>
+</html>
